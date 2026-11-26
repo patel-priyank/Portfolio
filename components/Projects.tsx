@@ -16,7 +16,7 @@ const Projects = async ({ params }: { params: { featured: boolean } }) => {
           data-reveal
           className="border border-(--text-muted)/30 bg-(--bg-alt) rounded-2xl grid grid-rows-subgrid row-span-4 gap-4 p-4"
         >
-          <div className="relative">
+          <div>
             <Image
               src={project.image_url}
               alt=""
@@ -25,12 +25,6 @@ const Projects = async ({ params }: { params: { featured: boolean } }) => {
               sizes="(min-width: 640px) 456px, 100vw"
               className="w-full object-cover rounded-lg select-none"
             />
-
-            {project.under_development && (
-              <span className="absolute top-3.5 right-3.5 bg-(--bg-alt) text-(--text-muted) text-sm rounded-md px-3 py-1 pointer-events-none border border-(--text-muted) select-none">
-                Under development
-              </span>
-            )}
           </div>
 
           <h3 className="text-lg font-medium line-clamp-2 px-0.5">{project.title}</h3>
