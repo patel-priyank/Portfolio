@@ -99,6 +99,22 @@
 
     @apply flex flex-col gap-3 items-start justify-end p-4 rounded-2xl;
   }
+
+  .compose {
+    @apply relative rounded-2xl border border-(--accent) bg-(--accent-light) shadow-[0_3px_0_var(--accent)];
+
+    textarea {
+      @apply rounded-b-2xl bg-(--bg);
+    }
+
+    &::after {
+      @apply content-[''] pointer-events-none absolute -inset-x-1.25 -top-1.25 -bottom-2 rounded-[calc(var(--radius-2xl)+4px)] border-2 border-transparent transition-colors;
+    }
+
+    &:has(textarea:focus-visible)::after {
+      @apply border-(--accent);
+    }
+  }
 }
 
 :root,

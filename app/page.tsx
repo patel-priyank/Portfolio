@@ -3,7 +3,7 @@ import Link from 'next/link';
 
 import { PencilRulerIcon, PenNibIcon } from '@phosphor-icons/react/dist/ssr';
 
-import Contacts from '@/components/Contacts';
+import Contact from '@/components/Contact';
 import Experience from '@/components/Experience';
 import Hero from '@/components/Hero';
 import Portfolios from '@/components/Portfolios';
@@ -73,7 +73,7 @@ const HomePage = () => {
 
         <section className="flex flex-col gap-6">
           <h2 data-reveal className="text-xl font-semibold text-center text-balance">
-            More of what I do
+            A little more of me
           </h2>
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
             <Socials />
@@ -84,8 +84,8 @@ const HomePage = () => {
           <h2 data-reveal className="text-xl font-semibold text-center text-balance">
             Reach out to me
           </h2>
-          <div className="grid grid-cols-2 gap-4">
-            <Contacts />
+          <div>
+            <Contact />
           </div>
         </section>
 
