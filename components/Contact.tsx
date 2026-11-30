@@ -1,5 +1,7 @@
 import { PaperPlaneTiltIcon } from '@phosphor-icons/react/dist/ssr';
 
+import CopyEmailBtn from '@/components/CopyEmailBtn';
+
 const email = process.env.EMAIL!;
 const subject = 'Hello from your portfolio';
 
@@ -20,16 +22,21 @@ const Contact = () => {
 
         <textarea
           name="body"
+          aria-label="Message"
           required
           placeholder="Say hi, ask a question, or pitch an idea…"
-          className="block w-full h-40 resize-none px-4 py-3 outline-none placeholder:text-(--text-muted)"
+          className="block w-full h-60 resize-none px-4 py-3 outline-none placeholder:text-(--text-muted)"
         />
       </div>
 
-      <button type="submit" className="button self-end">
-        <PaperPlaneTiltIcon className="shrink-0" weight="bold" />
-        Send email
-      </button>
+      <div className="flex gap-x-2 gap-y-3 flex-wrap justify-end">
+        <CopyEmailBtn email={email} />
+
+        <button type="submit" className="button">
+          <PaperPlaneTiltIcon className="shrink-0" weight="bold" />
+          Send email
+        </button>
+      </div>
     </form>
   );
 };

@@ -104,7 +104,7 @@
     @apply relative rounded-2xl border border-(--accent) bg-(--accent-light) shadow-[0_3px_0_var(--accent)];
 
     textarea {
-      @apply rounded-b-2xl bg-(--bg);
+      @apply rounded-b-2xl bg-(--bg) bg-center bg-fixed bg-size-[36px_36px] bg-[linear-gradient(to_right,var(--bg-alt)_1px,transparent_1px),linear-gradient(to_bottom,var(--bg-alt)_1px,transparent_1px)];
     }
 
     &::after {
