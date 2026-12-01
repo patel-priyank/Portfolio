@@ -9,13 +9,13 @@ const subject = 'Hello from your portfolio';
 const Contact = () => {
   return (
     <MailtoForm email={email}>
-      <div className="compose relative rounded-xl border border-(--accent) bg-(--accent-light)">
-        <div className="flex gap-3 px-4 py-3 border-b border-(--accent)/50">
+      <div className="compose relative rounded-xl border border-(--accent) bg-(--bg-alt)">
+        <div className="flex gap-3 px-4 py-3 border-b border-(--bg)">
           <span className="w-16 shrink-0 text-(--text-muted)">To</span>
           <span className="truncate">{email}</span>
         </div>
 
-        <div className="flex gap-3 px-4 py-3 border-b border-(--accent)/50">
+        <div className="flex gap-3 px-4 py-3 border-b border-(--bg)">
           <span className="w-16 shrink-0 text-(--text-muted)">Subject</span>
           <span className="truncate">{subject}</span>
           <input type="hidden" name="subject" value={subject} />
