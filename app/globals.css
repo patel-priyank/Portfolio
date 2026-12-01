@@ -57,7 +57,7 @@
       --depth var(--press-duration) var(--press-timing-fn),
       translate var(--press-duration) var(--press-timing-fn);
 
-    &:hover {
+    @variant hover {
       --depth: calc(3px + var(--lift));
 
       @apply bg-(--accent-dark) text-(--bg) -translate-y-(--lift);
