@@ -109,6 +109,18 @@
       @apply border-(--accent);
     }
   }
+
+  .note {
+    --fold: --spacing(8);
+
+    @apply border border-(--text-muted) bg-(--bg-alt) rounded-2xl p-4 text-(--text-muted) flex flex-col gap-3 relative;
+
+    clip-path: polygon(0 0, calc(100% - var(--fold)) 0, 100% var(--fold), 100% 100%, 0 100%);
+
+    &::before {
+      @apply content-[''] absolute -top-px -right-px size-(--fold) rounded-bl-xl bg-[linear-gradient(225deg,transparent_50%,var(--text-muted)_50%)];
+    }
+  }
 }
 
 :root,

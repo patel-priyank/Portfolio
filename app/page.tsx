@@ -94,10 +94,7 @@ const HomePage = () => {
             Older portfolios
           </h2>
           <div className="flex flex-col gap-4">
-            <div
-              data-reveal
-              className="border border-l-4 border-(--text-muted) bg-(--bg-alt) rounded-2xl rounded-tl-none p-4 text-(--text-muted) flex flex-col gap-3 sm:col-span-3"
-            >
+            <div data-reveal className="note">
               <PenNibIcon className="text-2xl shrink-0" />
 
               <p className="px-0.5">
