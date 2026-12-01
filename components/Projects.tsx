@@ -14,7 +14,7 @@ const Projects = async ({ params }: { params: { featured: boolean } }) => {
         <div
           key={index}
           data-reveal
-          className="border border-(--text-muted)/12.5 bg-(--bg-alt) rounded-2xl grid grid-rows-subgrid row-span-4 gap-4 p-4"
+          className="border border-(--text-muted)/12.5 bg-(--bg-alt) rounded-xl grid grid-rows-subgrid row-span-4 gap-4 p-4"
         >
           <div>
             <Image
@@ -23,7 +23,7 @@ const Projects = async ({ params }: { params: { featured: boolean } }) => {
               width={512}
               height={512}
               sizes="(min-width: 640px) 456px, 100vw"
-              className="w-full object-cover rounded-lg select-none"
+              className="w-full object-cover rounded-md select-none"
             />
           </div>
 

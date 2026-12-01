@@ -26,7 +26,7 @@ const Hero = () => {
         <div
           key={index}
           data-reveal
-          className="border border-(--text-muted)/12.5 w-full flex flex-col gap-2.5 max-w-3xs sm:max-w-none bg-(--bg-alt) rounded-2xl p-4 text-(--text-muted)"
+          className="border border-(--text-muted)/12.5 w-full flex flex-col gap-2.5 max-w-3xs sm:max-w-none bg-(--bg-alt) rounded-xl p-4 text-(--text-muted)"
         >
           <span className="mt-0.5">{highlight.icon}</span>
           <span className="text-sm truncate">{highlight.text}</span>

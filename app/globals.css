@@ -93,20 +93,20 @@
   }
 
   .button {
-    --ring-radius: var(--radius-lg);
+    --ring-radius: var(--radius-md);
 
-    @apply flex gap-2 items-center px-3 py-1.5 rounded-lg;
+    @apply flex gap-2 items-center px-3 py-1.5 rounded-md;
   }
 
   .tile {
-    --ring-radius: var(--radius-2xl);
+    --ring-radius: var(--radius-xl);
 
-    @apply flex flex-col gap-3 items-start justify-end p-4 rounded-2xl;
+    @apply flex flex-col gap-3 items-start justify-end p-4 rounded-xl;
   }
 
   .compose {
     &::after {
-      @apply content-[''] pointer-events-none absolute -inset-1.25 rounded-[calc(var(--radius-2xl)+4px)] border-2 border-transparent transition-colors;
+      @apply content-[''] pointer-events-none absolute -inset-1.25 rounded-[calc(var(--radius-xl)+4px)] border-2 border-transparent transition-colors;
     }
 
     &:has(textarea:focus-visible)::after {
@@ -117,12 +117,12 @@
   .note {
     --fold: --spacing(8);
 
-    @apply border border-(--text-muted) bg-(--bg-alt) rounded-2xl p-4 text-(--text-muted) flex flex-col gap-3 relative;
+    @apply border border-(--text-muted) bg-(--bg-alt) rounded-xl p-4 text-(--text-muted) flex flex-col gap-3 relative;
 
     clip-path: polygon(0 0, calc(100% - var(--fold)) 0, 100% var(--fold), 100% 100%, 0 100%);
 
     &::before {
-      @apply content-[''] absolute -top-px -right-px size-(--fold) rounded-bl-xl bg-[linear-gradient(225deg,transparent_50%,var(--text-muted)_50%)];
+      @apply content-[''] absolute -top-px -right-px size-(--fold) rounded-bl-lg bg-[linear-gradient(225deg,transparent_50%,var(--text-muted)_50%)];
     }
   }
 }
