@@ -14,6 +14,12 @@
   initial-value: 3px;
 }
 
+@property --border-angle {
+  syntax: '<angle>';
+  inherits: false;
+  initial-value: 0deg;
+}
+
 @utility letterpress {
   @apply text-(--bg) text-shadow-[0_1px_0_color-mix(in_srgb,var(--text-muted)_50%,transparent)];
 }
@@ -125,6 +131,24 @@
       @apply content-[''] absolute -top-px -right-px size-(--fold) rounded-bl-lg bg-[linear-gradient(225deg,transparent_50%,var(--text-muted)_50%)];
     }
   }
+
+  .border-spin {
+    @apply relative;
+
+    &::before {
+      @apply content-[''] absolute -inset-px rounded-[inherit] p-px pointer-events-none;
+
+      background: conic-gradient(from var(--border-angle), transparent 50%, var(--accent)) border-box;
+      mask:
+        linear-gradient(#000 0 0) content-box exclude,
+        linear-gradient(#000 0 0);
+      animation: border-spin 4s linear infinite;
+
+      @media (prefers-reduced-motion: reduce) {
+        @apply bg-(--accent) animate-none;
+      }
+    }
+  }
 }
 
 :root {
@@ -209,6 +233,12 @@ main * {
         @apply block;
       }
     }
+  }
+}
+
+@keyframes border-spin {
+  to {
+    --border-angle: 360deg;
   }
 }
 
