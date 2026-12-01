@@ -9,12 +9,12 @@ const Contact = () => {
   return (
     <form data-reveal action={`mailto:${email}`} method="get" className="flex flex-col gap-4">
       <div className="compose relative rounded-2xl border border-(--accent) bg-(--accent-light)">
-        <div className="flex gap-3 px-4 py-3 border-b border-(--accent)/30">
+        <div className="flex gap-3 px-4 py-3 border-b border-(--accent)/50">
           <span className="w-16 shrink-0 text-(--text-muted)">To</span>
           <span className="truncate">{email}</span>
         </div>
 
-        <div className="flex gap-3 px-4 py-3 border-b border-(--accent)/30">
+        <div className="flex gap-3 px-4 py-3 border-b border-(--accent)/50">
           <span className="w-16 shrink-0 text-(--text-muted)">Subject</span>
           <span className="truncate">{subject}</span>
           <input type="hidden" name="subject" value={subject} />
