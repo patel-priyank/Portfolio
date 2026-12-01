@@ -8,7 +8,7 @@ const highlights = [
   },
   {
     icon: <CalendarCheckIcon weight="bold" />,
-    text: '6 years of experience',
+    text: '5+ years of experience',
     glow: false
   },
   {
