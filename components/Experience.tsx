@@ -21,7 +21,7 @@ const Experience = async () => {
         >
           <span
             aria-hidden="true"
-            className="text-5xl font-mono font-medium tracking-tighter text-(--bg) select-none text-shadow-[0_1px_0_var(--text-muted)]"
+            className="text-5xl font-mono font-medium tracking-tighter select-none letterpress"
           >
             {new Date(role.start_date).getFullYear()}
           </span>

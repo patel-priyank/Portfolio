@@ -116,7 +116,7 @@ const ThemeDialog = () => {
           {themes.map((theme, index) => (
             <label
               key={index}
-              className="theme-card tile h-35 relative bg-(--bg-alt) text-(--accent)"
+              className="tile h-35 relative bg-(--bg-alt) text-(--accent)"
               style={getThemeVars(theme) as React.CSSProperties}
             >
               <input

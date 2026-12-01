@@ -14,6 +14,10 @@
   initial-value: 3px;
 }
 
+@utility letterpress {
+  @apply text-(--bg) text-shadow-[0_1px_0_color-mix(in_srgb,var(--text-muted)_50%,transparent)];
+}
+
 @layer base {
   * {
     &:focus-visible {
@@ -123,8 +127,7 @@
   }
 }
 
-:root,
-.theme-card {
+:root {
   --accent-light: color-mix(in srgb, var(--accent) 15%, var(--bg));
   --accent-dark: color-mix(in srgb, var(--accent) 65%, var(--bg));
 }
