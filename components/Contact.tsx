@@ -1,13 +1,14 @@
 import { PaperPlaneTiltIcon } from '@phosphor-icons/react/dist/ssr';
 
 import CopyEmailBtn from '@/components/CopyEmailBtn';
+import MailtoForm from '@/components/MailtoForm';
 
 const email = process.env.EMAIL!;
 const subject = 'Hello from your portfolio';
 
 const Contact = () => {
   return (
-    <form data-reveal action={`mailto:${email}`} method="get" className="flex flex-col gap-4">
+    <MailtoForm email={email}>
       <div className="compose relative rounded-2xl border border-(--accent) bg-(--accent-light)">
         <div className="flex gap-3 px-4 py-3 border-b border-(--accent)/50">
           <span className="w-16 shrink-0 text-(--text-muted)">To</span>
@@ -37,7 +38,7 @@ const Contact = () => {
           Send email
         </button>
       </div>
-    </form>
+    </MailtoForm>
   );
 };
 
