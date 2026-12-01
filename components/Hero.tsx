@@ -34,6 +34,7 @@ const Hero = () => {
         >
           <span className="mt-0.5">{highlight.icon}</span>
           <span className="text-sm truncate">{highlight.text}</span>
+          {highlight.glow && <span aria-hidden className="border-spin-glow" />}
         </div>
       ))}
     </>

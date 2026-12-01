@@ -148,6 +148,26 @@
         @apply bg-(--accent) animate-none;
       }
     }
+
+    .border-spin-glow {
+      @apply absolute inset-0 rounded-[inherit] pointer-events-none blur-[2px];
+
+      &::before {
+        @apply content-[''] absolute inset-[-1.5px] rounded-[inherit] p-1;
+
+        background: conic-gradient(from var(--border-angle), transparent 70%, var(--accent)) border-box;
+        mask:
+          linear-gradient(#000 0 0) content-box exclude,
+          linear-gradient(#000 0 0);
+        animation: border-spin 4s linear infinite;
+
+        @media (prefers-reduced-motion: reduce) {
+          @apply animate-none;
+
+          background: color-mix(in srgb, var(--accent) 40%, transparent) border-box;
+        }
+      }
+    }
   }
 }
 
