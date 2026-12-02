@@ -129,13 +129,14 @@
   .sparkle {
     @apply absolute size-(--size) -translate-1/2 pointer-events-none;
 
-    filter: drop-shadow(0 0 3px var(--accent)) drop-shadow(0 0 8px var(--accent));
+    --sparkle-edge: color-mix(in srgb, var(--accent) 50%, var(--text));
+
+    filter: drop-shadow(0 0 1px var(--sparkle-edge)) drop-shadow(0 0 6px var(--accent));
     animation: twinkle var(--duration, 3s) ease-in-out var(--delay, 0s) infinite both;
 
     &::before {
-      @apply content-[''] absolute inset-0;
+      @apply content-[''] absolute inset-0 bg-(--accent);
 
-      background: radial-gradient(circle, #fff 0 15%, var(--accent) 45%);
       clip-path: polygon(50% 0, 62% 38%, 100% 50%, 62% 62%, 50% 100%, 38% 62%, 0 50%, 38% 38%);
     }
 
