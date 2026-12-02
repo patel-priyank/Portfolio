@@ -41,9 +41,9 @@ const Hero = () => {
         <div
           key={index}
           data-reveal
-          className={`border w-full flex gap-2 max-w-3xs sm:max-w-none bg-(--bg-alt) rounded-xl p-4 text-(--text-muted) relative ${highlight.sparkles ? 'border-(--accent)/25' : 'border-(--text-muted)/12.5'}`}
+          className={`border w-full flex gap-2 items-center max-w-3xs sm:max-w-none bg-(--bg-alt) rounded-xl p-4 text-(--text-muted) relative ${highlight.sparkles ? 'border-(--accent)/25' : 'border-(--text-muted)/12.5'}`}
         >
-          <span className="mt-0.5">{highlight.icon}</span>
+          <span className="text-lg">{highlight.icon}</span>
           <span className="text-sm truncate">{highlight.text}</span>
           {highlight.sparkles?.map((sparkle, i) => (
             <span
