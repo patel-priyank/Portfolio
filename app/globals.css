@@ -14,12 +14,6 @@
   initial-value: 3px;
 }
 
-@property --border-angle {
-  syntax: '<angle>';
-  inherits: false;
-  initial-value: 0deg;
-}
-
 @utility letterpress {
   @apply text-(--bg) text-shadow-[0_1px_0_color-mix(in_srgb,var(--text-muted)_50%,transparent)];
 }
@@ -132,41 +126,21 @@
     }
   }
 
-  .border-spin {
-    @apply relative;
+  .sparkle {
+    @apply absolute size-(--size) -translate-1/2 pointer-events-none;
+
+    filter: drop-shadow(0 0 3px var(--accent)) drop-shadow(0 0 8px var(--accent));
+    animation: twinkle var(--duration, 3s) ease-in-out var(--delay, 0s) infinite both;
 
     &::before {
-      @apply content-[''] absolute -inset-px rounded-[inherit] p-px pointer-events-none;
+      @apply content-[''] absolute inset-0;
 
-      background: conic-gradient(from var(--border-angle), transparent 50%, var(--accent)) border-box;
-      mask:
-        linear-gradient(#000 0 0) content-box exclude,
-        linear-gradient(#000 0 0);
-      animation: border-spin 4s linear infinite;
-
-      @media (prefers-reduced-motion: reduce) {
-        @apply bg-(--accent) animate-none;
-      }
+      background: radial-gradient(circle, #fff 0 15%, var(--accent) 45%);
+      clip-path: polygon(50% 0, 62% 38%, 100% 50%, 62% 62%, 50% 100%, 38% 62%, 0 50%, 38% 38%);
     }
 
-    .border-spin-glow {
-      @apply absolute inset-0 rounded-[inherit] pointer-events-none blur-[2px];
-
-      &::before {
-        @apply content-[''] absolute inset-[-1.5px] rounded-[inherit] p-1;
-
-        background: conic-gradient(from var(--border-angle), transparent 70%, var(--accent)) border-box;
-        mask:
-          linear-gradient(#000 0 0) content-box exclude,
-          linear-gradient(#000 0 0);
-        animation: border-spin 4s linear infinite;
-
-        @media (prefers-reduced-motion: reduce) {
-          @apply animate-none;
-
-          background: color-mix(in srgb, var(--accent) 40%, transparent) border-box;
-        }
-      }
+    @media (prefers-reduced-motion: reduce) {
+      @apply animate-none opacity-90;
     }
   }
 }
@@ -256,9 +230,23 @@ main * {
   }
 }
 
-@keyframes border-spin {
-  to {
-    --border-angle: 360deg;
+@keyframes twinkle {
+  0%,
+  100% {
+    opacity: 0;
+    scale: 0.2;
+    rotate: 0deg;
+  }
+
+  40%,
+  60% {
+    opacity: 1;
+    scale: 1;
+  }
+
+  50% {
+    scale: 1.35;
+    rotate: 90deg;
   }
 }
 
