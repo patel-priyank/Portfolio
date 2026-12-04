@@ -20,7 +20,8 @@ import './globals.css';
 const baseUrl = process.env.NEXT_PUBLIC_BASE_URL!;
 
 const title = 'Priyank Patel';
-const description = 'Full stack developer. I build end-to-end web applications.';
+const description =
+  'Full stack developer with 5+ years of experience in React, Angular, TypeScript, and Node.js. Based in Bengaluru, available immediately.';
 
 const inter = Inter({
   variable: '--font-inter',
